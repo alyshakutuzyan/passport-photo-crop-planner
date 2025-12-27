@@ -1,0 +1,12 @@
+{
+  "name": "passport-photo-crop-planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Work out the crop rectangle and output size for a passport photo from the head position: ICAO 35x45 mm, US 2x2 inch and UK.",
+  "scripts": {
+    "test": "node --test",
+    "start": "python -m http.server 8000"
+  },
+  "license": "MIT"
+}
